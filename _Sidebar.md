@@ -3,6 +3,9 @@
 
 - [벌금 현황](https://github.com/gazi-gazi/real-mysql/wiki/%EB%B2%8C%EA%B8%88)
 
+## 🤹‍♀️ 회고
+- [12월 21일 회고](https://github.com/gazi-gazi/real-mysql/wiki/12%EC%9B%94-21%EC%9D%BC-%EB%94%94%EB%B9%84%EB%94%94%EB%B9%84%EB%94%A5-%ED%9A%8C%EA%B3%A0-(5,-6%EC%9E%A5))
+
 ## ⚙️ 설정
 - [DataGrip을 이용하여 접속하기](https://github.com/gazi-gazi/real-mysql/wiki/DataGrip%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EC%A0%91%EC%86%8D%ED%95%98%EA%B8%B0)
 
